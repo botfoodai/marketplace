@@ -1,0 +1,41 @@
+{
+  "name": "botfood",
+  "description": "Botfood's plugin marketplace — RaLHF and related context-engineering tools for Codex.",
+  "owner": {
+    "name": "Bot Food Corporation",
+    "url": "https://botfood.ai"
+  },
+  "interface": {
+    "displayName": "Botfood"
+  },
+  "plugins": [
+    {
+      "name": "ralhf",
+      "description": "RaLHF is a context selection assistant that gathers relevant personal, project, and connector context before Codex works on a task.",
+      "author": {
+        "name": "Bot Food Corporation",
+        "url": "https://botfood.ai"
+      },
+      "source": {
+        "source": "url",
+        "url": "https://github.com/botfoodai/RaLHF.git",
+        "ref": "main"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity",
+      "homepage": "https://ralhf.ai",
+      "license": "Apache-2.0",
+      "keywords": [
+        "ralhf",
+        "personalization",
+        "context",
+        "memory",
+        "ai-agent",
+        "mcp"
+      ]
+    }
+  ]
+}
