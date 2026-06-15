@@ -9,6 +9,7 @@
   "plugins": [
     {
       "name": "ralhf",
+      "displayName": "RaLHF",
       "description": "Turns Claude into your personal context engineer — assembles relevant context from your RaLHF wiki, memory, files, and connected apps before every task.",
       "author": {
         "name": "Bot Food Corporation",
