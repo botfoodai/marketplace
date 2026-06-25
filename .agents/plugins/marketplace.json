@@ -19,7 +19,8 @@
       "source": {
         "source": "url",
         "url": "https://github.com/botfoodai/RaLHF.git",
-        "ref": "main"
+        "ref": "main",
+        "sha": "9c2ce94a934ad606da2a50bda8926a8510696d64"
       },
       "policy": {
         "installation": "AVAILABLE",
